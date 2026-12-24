@@ -1,0 +1,22 @@
+# Local environment for Python 3.11. Google Colab supplies google.colab.
+# Install torch and torchvision as a matched pair.
+torch==2.7.1
+torchvision==0.22.1
+
+# Image processing, metrics, plots and training logs
+numpy==1.26.4
+pandas==2.2.3
+Pillow==11.3.0
+scikit-learn==1.6.1
+# Scratch_CNN.py calls matplotlib.cm.get_cmap for Grad-CAM.
+matplotlib==3.8.4
+tqdm==4.67.1
+
+# Hyperparameter search and spreadsheet export
+optuna==4.3.0
+openpyxl==3.1.5
+
+# Notebook kernel, progress bars and pandas table styling
+ipykernel==6.29.5
+ipywidgets==8.1.7
+Jinja2==3.1.6
