@@ -6,7 +6,7 @@
 
 ## Project Team
 
-- Banu Arun
+- Banu Arunachalam
 - Sam Ederington
 - Cindy Hansel
 - Jianxiang Qi
