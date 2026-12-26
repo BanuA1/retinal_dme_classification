@@ -1,6 +1,17 @@
-# Detecting diabetic macular edema in retinal OCT images
+# Detecting Diabetic Macular Edema in Retinal OCT Images
 
-**CSCI 5526 · Machine Learning for Healthcare · Group #8**
+**CSCI 5526 · Machine Learning for Healthcare · Group 8**
+
+**University of Minnesota – Twin Cities**
+
+## Project Team
+
+- Banu Arun
+- Sam Ederington
+- Cindy Hansel
+- Jianxiang Qi
+
+## Project Overview
 
 This project compares a custom convolutional neural network (CNN) trained from scratch with ResNet-18 for detecting diabetic macular edema (DME) in optical coherence tomography (OCT) images. We study how the choice of negative examples, input resolution, network architecture and training dataset affect detection on Kermany and OCTDL.
 
